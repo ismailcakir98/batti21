@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="tr">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+		<meta name="mobile-web-app-capable" content="yes">
+		<meta name="apple-mobile-web-app-capable" content="yes">
+		<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+		<meta name="apple-mobile-web-app-title" content="Battı 21">
+		<meta name="theme-color" content="#21130b">
+		<meta name="robots" content="noindex">
+		<title>Battı 21</title>
+		<style>
+:root { --ust: env(safe-area-inset-top, 0px); --alt: env(safe-area-inset-bottom, 0px); }
+html, body, #canvas { margin: 0; padding: 0; border: 0; }
+html, body { height: 100%; background: #21130b; overflow: hidden; overscroll-behavior: none; touch-action: none; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; }
+#canvas { display: block; outline: none; touch-action: none; }
+#olcu { position: fixed; visibility: hidden; pointer-events: none; padding-top: var(--ust); padding-bottom: var(--alt); }
+#status { position: fixed; inset: 0; background: #21130b url("index.jpg") center / cover no-repeat; font: 600 15px -apple-system, system-ui, sans-serif; color: #fff6e3; }
+#cubuk { position: absolute; left: 24px; right: 24px; max-width: 420px; margin: 0 auto; bottom: calc(26px + var(--alt)); height: 20px; border-radius: 12px; border: 2px solid #d9a441; background: #1c0f08; overflow: hidden; }
+#dol { height: 100%; width: 0; border-radius: 8px; background: linear-gradient(#ffd97a, #d58a1c); transition: width .2s; }
+#yazi { position: absolute; left: 0; right: 0; bottom: calc(56px + var(--alt)); padding: 0 24px; text-align: center; text-shadow: 0 1px 4px #000, 0 0 10px #000; }
+#kunye { position: absolute; left: 0; right: 0; bottom: calc(6px + var(--alt)); text-align: center; font-size: 10px; opacity: .55; }
+#tekrar { position: absolute; left: 24px; right: 24px; max-width: 420px; margin: 0 auto; bottom: calc(22px + var(--alt)); height: 46px; border-radius: 12px; border: 2px solid #d9a441; background: #8f1d1d; color: #fff6e3; font: inherit; font-size: 17px; }
+[hidden] { display: none !important; }
+		</style>
+		<link rel="apple-touch-icon" href="index.180x180.png">
+		<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
+<link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
+<link rel="manifest" href="index.manifest.json">
+
+	</head>
+	<body>
+		<canvas id="canvas"></canvas>
+		<div id="olcu"></div>
+		<div id="status"><div id="yazi">Hazırlanıyor…</div><div id="cubuk"><div id="dol"></div></div><button id="tekrar" hidden>Tekrar dene</button><div id="kunye"></div></div>
+		<script>const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":true,"fileSizes":{"index.pck":65607676,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4,"serviceWorker":"index.service.worker.js"}, BATTI = {"surum":"43c","parca":[["veri/e0ac1c04b930.bin",4194304],["veri/e010ad40aead.bin",4194304],["veri/b215658fe649.bin",4194304],["veri/aa298eb6625d.bin",4194304],["veri/f708619072de.bin",4194304],["veri/9111289e9052.bin",4194304],["veri/eac39444eb24.bin",4194304],["veri/5574f0d0ac6c.bin",4194304],["veri/32af457ce321.bin",4194304],["veri/384fd56708a3.bin",4194304],["veri/acca347af4eb.bin",4194304],["veri/d3d770a86535.bin",4194304],["veri/85bcb24ec5bb.bin",4194304],["veri/c994307cf320.bin",4194304],["veri/cd187910302b.bin",4194304],["veri/bacec58322b8.bin",2693116]],"boy":65607676,"wasm":"veri/ff9a6dd12862.wasm","wasmBoy":32012415,"wasmInen":9564619};</script>
+		<script src="yukle.js?0e626eba9d44"></script>
+		<script src="hafif.js?644032153154"></script>
+		<script src="index.js?94cf4581a4b6"></script>
+		<script>battiBaslat();</script>
+	</body>
+</html>
+
